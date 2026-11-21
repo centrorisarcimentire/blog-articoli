@@ -30,5 +30,5 @@ danni-da-animali.html | fatto 2026-11-19
 danni-da-immobili.html | fatto 2026-11-19
 diagnosi-tardiva-errata.html | fatto 2026-11-20
 responsabilita-datore-lavoro.html | fatto 2026-11-20
-errore-chirurgico.html | da fare
-errore-farmacologico.html | da fare
+errore-chirurgico.html | fatto 2026-11-21
+errore-farmacologico.html | fatto 2026-11-21
