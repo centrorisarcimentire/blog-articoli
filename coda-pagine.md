@@ -34,8 +34,8 @@ errore-chirurgico.html | fatto 2026-11-21
 errore-farmacologico.html | fatto 2026-11-21
 clinica-privata.html | fatto 2026-11-28
 medico-di-base.html | fatto 2026-11-28
-sinistri-lievi.html | da fare
-trasportato-incidente-risarcimento.html | da fare
+sinistri-lievi.html | fatto 2026-11-29
+trasportato-incidente-risarcimento.html | fatto 2026-11-29
 sinistro-con-torto.html | da fare
 danno-biologico-incidente-stradale.html | da fare
 pronto-soccorso.html | da fare
