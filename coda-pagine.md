@@ -38,8 +38,8 @@ sinistri-lievi.html | fatto 2026-11-29
 trasportato-incidente-risarcimento.html | fatto 2026-11-29
 sinistro-con-torto.html | fatto 2026-12-03
 danno-biologico-incidente-stradale.html | fatto 2026-12-03
-pronto-soccorso.html | da fare
-incidente-motociclista.html | da fare
+pronto-soccorso.html | fatto 2026-12-03
+incidente-motociclista.html | fatto 2026-12-03
 malasanita.html | da fare
 ospedale-pubblico.html | da fare
 ciclista-investito.html | da fare
