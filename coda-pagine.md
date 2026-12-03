@@ -36,8 +36,8 @@ clinica-privata.html | fatto 2026-11-28
 medico-di-base.html | fatto 2026-11-28
 sinistri-lievi.html | fatto 2026-11-29
 trasportato-incidente-risarcimento.html | fatto 2026-11-29
-sinistro-con-torto.html | da fare
-danno-biologico-incidente-stradale.html | da fare
+sinistro-con-torto.html | fatto 2026-12-03
+danno-biologico-incidente-stradale.html | fatto 2026-12-03
 pronto-soccorso.html | da fare
 incidente-motociclista.html | da fare
 malasanita.html | da fare
