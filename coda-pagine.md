@@ -40,8 +40,8 @@ sinistro-con-torto.html | fatto 2026-12-03
 danno-biologico-incidente-stradale.html | fatto 2026-12-03
 pronto-soccorso.html | fatto 2026-12-03
 incidente-motociclista.html | fatto 2026-12-03
-malasanita.html | da fare
-ospedale-pubblico.html | da fare
+malasanita.html | fatto 2026-12-04
+ospedale-pubblico.html | fatto 2026-12-04
 ciclista-investito.html | da fare
 pedone-investito.html | da fare
 colpo-di-frusta.html | da fare
