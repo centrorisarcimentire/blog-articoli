@@ -42,8 +42,8 @@ pronto-soccorso.html | fatto 2026-12-03
 incidente-motociclista.html | fatto 2026-12-03
 malasanita.html | fatto 2026-12-04
 ospedale-pubblico.html | fatto 2026-12-04
-ciclista-investito.html | da fare
-pedone-investito.html | da fare
+ciclista-investito.html | fatto 2026-12-05
+pedone-investito.html | fatto 2026-12-05
 colpo-di-frusta.html | da fare
 lesioni-permanenti-incidente.html | da fare
 infezione-ospedaliera.html | da fare
