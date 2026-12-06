@@ -44,6 +44,6 @@ malasanita.html | fatto 2026-12-04
 ospedale-pubblico.html | fatto 2026-12-04
 ciclista-investito.html | fatto 2026-12-05
 pedone-investito.html | fatto 2026-12-05
-colpo-di-frusta.html | da fare
-lesioni-permanenti-incidente.html | da fare
+colpo-di-frusta.html | fatto 2026-12-06
+lesioni-permanenti-incidente.html | fatto 2026-12-06
 infezione-ospedaliera.html | da fare
