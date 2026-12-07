@@ -46,4 +46,4 @@ ciclista-investito.html | fatto 2026-12-05
 pedone-investito.html | fatto 2026-12-05
 colpo-di-frusta.html | fatto 2026-12-06
 lesioni-permanenti-incidente.html | fatto 2026-12-06
-infezione-ospedaliera.html | da fare
+infezione-ospedaliera.html | fatto 2026-12-07
