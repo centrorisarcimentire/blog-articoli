@@ -1,0 +1,19 @@
+
+/* ── Ti richiamiamo noi (22-12-2026) ── */
+.cr-richiamami { margin: 2.5rem 0; padding: 1.5rem; background: var(--brand-surface); border: 1px solid var(--brand-border); border-left: 4px solid var(--brand-accent); border-radius: var(--radius); }
+.prose .cr-richiamami__titolo { margin: 0 0 .25rem; font-size: 1.25rem; font-weight: 700; color: var(--brand-primary); outline: none; }
+.prose .cr-richiamami__testo { margin: 0 0 1rem; font-size: .95rem; }
+.cr-richiamami form { display: grid; gap: .875rem; }
+.cr-richiamami form > div > label { display: block; margin-bottom: .25rem; font-size: .875rem; font-weight: 600; color: var(--brand-primary); }
+.cr-richiamami input[type="text"], .cr-richiamami input[type="tel"] { width: 100%; padding: .7rem .8rem; border: 1.5px solid var(--slate-300); border-radius: .5rem; font: inherit; font-size: 1rem; background: #fff; }
+.cr-richiamami input:focus-visible { outline: 2px solid var(--brand-primary); outline-offset: 1px; }
+@media (min-width: 640px) {
+  .cr-richiamami form { grid-template-columns: 1fr 1fr; }
+  .cr-richiamami form > .contact-form__checkbox, .cr-richiamami form > .form-error { grid-column: 1 / -1; }
+  .cr-richiamami form > button { justify-self: start; grid-column: 1 / -1; }
+}
+.chatbot-panel__link { margin: .75rem 0 0; font-size: .8125rem; text-align: center; }
+.chatbot-panel__link a { color: var(--brand-primary); text-decoration: underline; }
+/* Barra in alto: niente trattino isolato quando il telefono è nascosto */
+.topbar__tel:not([style]) + .topbar__divider { display: none; }
+@media (min-width: 640px) { .topbar__tel:not([style]) + .topbar__divider { display: inline; } }
