@@ -22,7 +22,7 @@ $resa = fn($r) => $r['visita'] >= 50 ? number_format(100 * $r['contatti'] / $r['
 // Lettura in parole semplici: solo con abbastanza visite, altrimenti il dato inganna
 $frasi = []; $media = $tot['visita'] > 0 ? $contatti / $tot['visita'] : 0;
 foreach ($righe as $r) {
-    if ($r['k'] === 'non_nota' || $r['visita'] < 50 || $media <= 0) continue;
+    if (in_array($r['k'], ['non_nota', 'diretto'], true) || $r['visita'] < 50 || $media <= 0) continue;
     $q = $r['contatti'] / $r['visita'];
     if ($r['contatti'] >= 5 && $q >= $media * 1.3) $frasi[] = ['ok', "<strong>" . h($r['nome']) . "</strong>: rende più della media, conviene spingere qui."];
     elseif ($r['visita'] >= 100 && $q <= $media * 0.5) $frasi[] = ['mid', "<strong>" . h($r['nome']) . "</strong>: porta visite ma pochi contatti, c'è da migliorare."];
