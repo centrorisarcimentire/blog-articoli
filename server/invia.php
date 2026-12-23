@@ -40,6 +40,10 @@ $area = riga(campo('area', 60));
 $msg  = campo('messaggio', 5000);
 $sim  = riga(campo('simulazione', 700));
 $pag  = riga(campo('pagina', 200));
+$fonte = riga(campo('fonte', 20));
+$come  = riga(campo('come', 20));
+$lib = __DIR__ . '/../blog-import/contatti-lib.php';
+if (is_file($lib)) require $lib;
 
 if (mb_strlen($nome) < 2) rispondi(false, 'Scrivi il tuo nome.', 422);
 if (strlen((string)preg_replace('/\D/', '', $tel)) < 8) rispondi(false, 'Controlla il numero di telefono.', 422);
@@ -71,6 +75,8 @@ if ($area !== '') $righe[] = ['Tipo di caso', $area];
 if ($msg !== '')  $righe[] = ['Messaggio', $msg];
 if ($sim !== '')  $righe[] = ['Simulazione', $sim];
 if ($pag !== '')  $righe[] = ['Pagina di partenza', $pag];
+if (defined('CR_COME') && isset(CR_COME[$come])) $righe[] = ['Ci ha conosciuto tramite', CR_COME[$come]];
+if (defined('CR_FONTI') && isset(CR_FONTI[$fonte]) && $fonte !== 'non_nota') $righe[] = ['Arrivato sul sito da', CR_FONTI[$fonte]];
 $righe[] = ['Informativa privacy', 'Letta'];
 if ($tipo === 'consulenza') $righe[] = ['Consenso dati sulla salute', 'Dato'];
 $righe[] = ['Ricevuta il', date('d/m/Y') . ' alle ' . date('H:i')];
@@ -95,5 +101,8 @@ $enc = fn(string $s) => mb_encode_mimeheader($s, 'UTF-8', 'B', "\r\n");
 $head = ['From: ' . $enc('Sito Centro Risarcimenti') . ' <' . MITT . '>', 'MIME-Version: 1.0', "Content-Type: multipart/alternative; boundary=\"$b\""];
 if ($mail !== '') $head[] = 'Reply-To: ' . $mail;
 mb_internal_encoding('UTF-8');
-if (@mail(DEST, $enc($ogg), $corpo, implode("\r\n", $head), '-f' . MITT)) rispondi(true, 'Richiesta inviata.');
+if (@mail(DEST, $enc($ogg), $corpo, implode("\r\n", $head), '-f' . MITT)) {
+    try { if (function_exists('cr_stat_registra')) cr_stat_registra($tipo, $fonte, $pag, $come); } catch (Throwable $e) {}
+    rispondi(true, 'Richiesta inviata.');
+}
 rispondi(false, 'Invio non riuscito. Chiamaci al +39 346 7427990.', 500);
